@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b110f">
+  <meta name="description" content="En Movimiento, página personal de Joel Manzano sobre actividad física y deporte.">
+  <title>En Movimiento | Joel Manzano</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="En Movimiento, ir al inicio">
+        <img class="brand-logo" src="logo_espe.png" alt="Logo de la Universidad ESPE">
+        <span class="brand-text">En Movimiento</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-list">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list" id="nav-list">
+          <li><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="nav-link" href="#actividad">Actividad física</a></li>
+          <li><a class="nav-link" href="#herramientas">Herramientas deportivas</a></li>
+          <li><a class="nav-link" href="#redes">Mis redes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <span class="eyebrow">Pedagogía de la actividad física y deporte</span>
+        <h1>Activa tu<br><span>mejor versión.</span></h1>
+        <p class="hero-subtitle">El movimiento transforma. Aquí comparto mi pasión por el deporte, la actividad física y una vida más saludable.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#sobre-mi">Conóceme <span aria-hidden="true">→</span></a>
+          <a class="button" href="#herramientas">Explora las herramientas</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" role="region" aria-label="Frase motivacional">
+      <div class="ticker-track">
+        <div class="ticker-group" aria-hidden="true">
+          <span>Muévete con propósito</span><span class="ticker-star">✳</span>
+          <span>Supera tus límites</span><span class="ticker-star">✳</span>
+          <span>El esfuerzo te transforma</span><span class="ticker-star">✳</span>
+          <span>Deporte para todos</span><span class="ticker-star">✳</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>Muévete con propósito</span><span class="ticker-star">✳</span>
+          <span>Supera tus límites</span><span class="ticker-star">✳</span>
+          <span>El esfuerzo te transforma</span><span class="ticker-star">✳</span>
+          <span>Deporte para todos</span><span class="ticker-star">✳</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="container about" id="sobre-mi">
+      <div class="about-photo" role="img" aria-label="Persona entrenando en un gimnasio">
+        <span>Joel Manzano · Movimiento y aprendizaje</span>
+      </div>
+
+      <div class="about-content">
+        <p class="section-label">Sobre mí</p>
+        <h2 class="section-heading">El deporte<br>nos transforma.</h2>
+        <p class="about-lead">Mi nombre es Joel Manzano y soy estudiante de Pedagogía de la Actividad Física y Deporte en la Universidad de las Fuerzas Armadas ESPE.</p>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <strong>Formación académica</strong>
+            <p>Estudiante de Pedagogía de la Actividad Física y Deporte.</p>
+          </article>
+          <article class="info-card">
+            <strong>Intereses deportivos</strong>
+            <p>Entrenamiento, movimiento saludable y desarrollo deportivo.</p>
+          </article>
+          <article class="info-card">
+            <strong>Objetivos profesionales</strong>
+            <p>Promover hábitos activos, aprendizaje y participación deportiva.</p>
+          </article>
+          <article class="info-card">
+            <strong>En la sociedad</strong>
+            <p>La actividad física puede impulsar bienestar, convivencia y calidad de vida.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="activity" id="actividad">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Bases del entrenamiento</p>
+          <h2 class="section-heading">Actividad física</h2>
+          <p>Conoce las capacidades físicas fundamentales y sus principales beneficios.</p>
+        </div>
+
+        <div class="activity-grid">
+          <article class="activity-card">
+            <div class="activity-image" role="img" aria-label="Ejercicio de fuerza"></div>
+            <div class="activity-body">
+              <h3>Fuerza</h3>
+              <p>Capacidad de aplicar tensión muscular contra una resistencia.</p>
+              <span class="activity-benefit">Beneficio: mejora el apoyo muscular y funcional.</span>
+              <button class="details-button" type="button" aria-expanded="false">Ampliar información</button>
+              <p class="extra-info">Puede trabajarse con cargas, ejercicios de peso corporal y movimientos progresivos adaptados a cada persona.</p>
+            </div>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-image" role="img" aria-label="Ejercicio de resistencia"></div>
+            <div class="activity-body">
+              <h3>Resistencia</h3>
+              <p>Capacidad de mantener un esfuerzo durante un tiempo prolongado.</p>
+              <span class="activity-benefit">Beneficio: favorece el trabajo aeróbico y la energía.</span>
+              <button class="details-button" type="button" aria-expanded="false">Ampliar información</button>
+              <p class="extra-info">Caminar, correr, nadar o montar bicicleta son formas variadas de desarrollar esta capacidad.</p>
+            </div>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-image" role="img" aria-label="Ejercicio de flexibilidad"></div>
+            <div class="activity-body">
+              <h3>Flexibilidad</h3>
+              <p>Amplitud con la que articulaciones y músculos pueden moverse.</p>
+              <span class="activity-benefit">Beneficio: contribuye a movimientos cómodos y controlados.</span>
+              <button class="details-button" type="button" aria-expanded="false">Ampliar información</button>
+              <p class="extra-info">El trabajo regular puede incluir movilidad articular, estiramientos suaves y ejercicios controlados.</p>
+            </div>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-image" role="img" aria-label="Ejercicio de coordinación"></div>
+            <div class="activity-body">
+              <h3>Coordinación</h3>
+              <p>Organización eficiente de movimientos entre músculos y sentidos.</p>
+              <span class="activity-benefit">Beneficio: mejora precisión, ritmo y control corporal.</span>
+              <button class="details-button" type="button" aria-expanded="false">Ampliar información</button>
+              <p class="extra-info">Se puede entrenar mediante juegos, lanzamientos, circuitos, danza y ejercicios de reacción.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools" id="herramientas">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Interacción</p>
+          <h2 class="section-heading">Herramientas deportivas</h2>
+          <p>Funciones prácticas desarrolladas con JavaScript puro.</p>
+        </div>
+
+        <div class="tools-grid">
+          <article class="tool-card">
+            <h3>Calculadora de IMC</h3>
+            <form class="bmi-form" id="bmi-form" novalidate>
+              <div class="field">
+                <label for="weight">Peso en kilogramos</label>
+                <input id="weight" name="weight" type="number" min="1" max="500" step="0.1" placeholder="Ej. 70" required>
+              </div>
+              <div class="field">
+                <label for="height">Estatura en centímetros</label>
+                <input id="height" name="height" type="number" min="1" max="300" step="0.1" placeholder="Ej. 170" required>
+              </div>
+              <div class="form-actions">
+                <button class="button button-primary" type="submit">Calcular</button>
+                <button class="button" id="clear-bmi" type="button">Limpiar</button>
+              </div>
+              <div class="bmi-result" id="bmi-result" role="status" aria-live="polite">El resultado aparecerá aquí.</div>
+              <p class="disclaimer">Herramienta informativa; no sustituye una evaluación médica profesional.</p>
+            </form>
+          </article>
+
+          <article class="tool-card">
+            <h3>Cronómetro deportivo</h3>
+            <div class="timer-display" id="timer-display" role="timer" aria-live="off">00:00.00</div>
+            <div class="timer-actions">
+              <button class="button button-primary" id="start-timer" type="button">Iniciar</button>
+              <button class="button" id="pause-timer" type="button">Pausa</button>
+              <button class="button" id="reset-timer" type="button">Reiniciar</button>
+            </div>
+          </article>
+
+          <article class="tool-card quote-card">
+            <h3>Motivación diaria</h3>
+            <p class="quote-text" id="quote-text">Presiona el botón para descubrir una frase motivacional.</p>
+            <div class="quote-actions">
+              <button class="button button-primary" id="generate-quote" type="button">Generar frase</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="social" id="redes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Sígueme el ritmo</p>
+          <h2 class="section-heading">Estamos conectados</h2>
+        </div>
+
+        <div class="social-grid">
+          <a class="social-card" style="--card-color: var(--facebook)" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Facebook en una pestaña nueva">
+            <span class="social-icon" aria-hidden="true">f</span>
+            <span><strong>Facebook</strong><small>Conversemos y compartamos ideas</small></span>
+          </a>
+          <a class="social-card" style="--card-color: var(--instagram)" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram en una pestaña nueva">
+            <span class="social-icon" aria-hidden="true">◎</span>
+            <span><strong>Instagram</strong><small>Momentos, motivación y energía</small></span>
+          </a>
+          <a class="social-card" style="--card-color: var(--tiktok)" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir TikTok en una pestaña nueva">
+            <span class="social-icon" aria-hidden="true">♪</span>
+            <span><strong>TikTok</strong><small>Videos breves con dinamismo</small></span>
+          </a>
+          <a class="social-card" style="--card-color: var(--whatsapp)" href="tel:+593979379586" aria-label="Llamar al número 0979379586">
+            <span class="social-icon" aria-hidden="true">☎</span>
+            <span><strong>Contacto</strong><small>0979379586</small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="footer-brand">En Movimiento · Joel Manzano</span>
+        <p>Universidad de las Fuerzas Armadas ESPE</p>
+        <p>Proyecto académico de Fundamentos de Programación · Derechos reservados © 2026</p>
+      </div>
+      <a class="back-top" href="#inicio">Volver al inicio ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
